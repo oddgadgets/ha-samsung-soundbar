@@ -4,7 +4,7 @@
 
 Controls a Samsung soundbar from Home Assistant over your own network, without the SmartThings cloud, using the soundbar's IP control.
 
-[![Add to Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vibribbonee&repository=ha-samsung-soundbar&category=integration)
+[![Add to Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=oddgadgets&repository=ha-samsung-soundbar&category=integration)
 
 ![Volume, input, sound mode and audio format on a dashboard](docs/soundbar.jpg)
 
